@@ -1,0 +1,568 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1545" height="1180" viewBox="0 0 1545 1180" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1545" height="1180" fill="#fff"/>
+<defs><pattern id="grass" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#eef5e6"/><circle cx="3" cy="3" r="0.8" fill="#cfe2bd"/><circle cx="8" cy="7" r="0.8" fill="#cfe2bd"/></pattern><pattern id="deck" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#e6d3b3"/><line x1="0" y1="0" x2="12" y2="0" stroke="#cdb48c" stroke-width="1.2"/></pattern><pattern id="gravel" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e4e4e0"/><circle cx="2" cy="2" r="0.9" fill="#c9c9c3"/><circle cx="6" cy="5" r="0.7" fill="#c9c9c3"/></pattern><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3c8dd6"/></marker></defs>
+<rect x="27.599999999999994" y="100.80000000000001" width="1024.8" height="1050.0" fill="url(#grass)" rx="6"/>
+<circle cx="57.0" cy="134.4" r="28.600244030748204" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="183.0" cy="126.0" r="26.78391632620727" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="309.0" cy="134.4" r="32.03481196691846" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="666.0" cy="134.4" r="25.960581010009196" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1035.6" cy="142.8" r="30.826761045220234" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1039.8" cy="651.0" r="29.039733627582144" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1035.6" cy="840.0" r="25.808988710134418" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1014.6" cy="1050.0" r="30.528075198488914" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="792.0" cy="1108.8" r="25.59370441364084" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="636.6" cy="1117.2" r="29.75327967845505" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="57.0" cy="1108.8" r="25.933481947533497" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="52.8" cy="546.0" r="26.152486640110585" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="876.0" cy="756.0" r="29.657451485996393" fill="#b9d5a0" stroke="#8fb875"/>
+<rect x="800.4" y="100.80000000000001" width="159.6" height="193.2" fill="url(#gravel)"/>
+<rect x="775.2" y="294.0" width="210.0" height="260.4" fill="url(#gravel)" stroke="#777" stroke-width="1.2" stroke-dasharray="7 4"/>
+<rect x="985.2" y="336.0" width="33.6" height="184.8" fill="#d9cfc0" stroke="#777" stroke-width="1" />
+<text x="1002.0" y="432.6" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">sand.</text>
+<rect x="970.5" y="298.2" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="970.5" y="539.7" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="970.5" y="420.0" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="779.4" y="298.2" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="779.4" y="539.7" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="840.3" y="315.0" width="79.8" height="197.4" rx="14" fill="#dbe7f3" stroke="#5f7fa0" stroke-width="1.5"/>
+<rect x="848.7" y="436.8" width="63.0" height="42.0" fill="#b9cde2" stroke="none" stroke-width="0" />
+<text x="880.2" y="369.6" font-size="12" font-weight="bold" fill="#5f7fa0" text-anchor="middle">EV</text>
+<rect x="775.2" y="445.2" width="12.6" height="25.2" fill="#2e8b57" stroke="none" stroke-width="0" />
+<text x="813.0" y="512.4" font-size="9" font-weight="bold" fill="#2e8b57" text-anchor="middle">⚡ krovėjas</text>
+<text x="880.2" y="283.5" font-size="10" font-weight="bold" fill="#555" text-anchor="middle">STOGINĖ EV 5×6,2 m</text>
+<rect x="817.2" y="554.4" width="126.0" height="394.8" fill="#dfe3c8" stroke="#8a8f6a" stroke-width="1" stroke-dasharray="7 4"/>
+<rect x="943.2" y="837.9" width="151.2" height="111.3" fill="#dfe3c8" stroke="#8a8f6a" stroke-width="1" stroke-dasharray="7 4"/>
+<text x="880.2" y="722.4" font-size="9" font-weight="bold" fill="#5f6640" text-anchor="middle">išvažiavimas</text>
+<text x="880.2" y="739.2" font-size="8" font-weight="normal" fill="#5f6640" text-anchor="middle">(žolė)</text>
+<path d="M880.2,768.6 V894.6 H1069.2" fill="none" stroke="#5f6640" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="523.2" y="348.6" width="252.0" height="50.4" fill="#f4efe6" stroke="none" stroke-width="0" />
+<line x1="422.4" y1="348.6" x2="775.2" y2="348.6" stroke="#8a7556" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="552.6" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="577.0" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="601.3" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="625.7" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="650.0" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="674.4" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="698.8" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="723.1" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="747.5" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<text x="657.6" y="338.1" font-size="8" font-weight="normal" fill="#6b5535" text-anchor="middle">stogo užlaida ~1,2 m – takas po stogu</text>
+<rect x="422.4" y="336.0" width="100.8" height="63.0" fill="#efe7da" stroke="#8a7556" stroke-width="1.2" stroke-dasharray="5 3"/>
+<rect x="426.6" y="342.3" width="14.7" height="44.1" fill="#fff" stroke="#8a7556" stroke-width="1" />
+<text x="441.3" y="354.9" font-size="8" font-weight="bold" fill="#6b5535" text-anchor="middle">Prieangis</text>
+<rect x="456.0" y="302.4" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="456.0" y="262.5" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="456.0" y="222.6" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="456.0" y="182.7" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="99.0" y="945.0" width="390.6" height="159.6" fill="url(#deck)" stroke="#a98d62" stroke-width="1.2" />
+<rect x="99.0" y="945.0" width="390.6" height="84.0" fill="none" stroke="#7a6542" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="98.2" y="947.5" width="5.9" height="5.0" fill="#555" stroke="none" stroke-width="0" />
+<rect x="98.2" y="1025.6" width="5.9" height="5.0" fill="#555" stroke="none" stroke-width="0" />
+<rect x="290.1" y="947.5" width="5.9" height="5.0" fill="#555" stroke="none" stroke-width="0" />
+<rect x="290.1" y="1025.6" width="5.9" height="5.0" fill="#555" stroke="none" stroke-width="0" />
+<rect x="480.4" y="947.5" width="5.9" height="5.0" fill="#555" stroke="none" stroke-width="0" />
+<rect x="480.4" y="1025.6" width="5.9" height="5.0" fill="#555" stroke="none" stroke-width="0" />
+<text x="294.3" y="1089.9" font-size="10" font-weight="bold" fill="#6b5535" text-anchor="middle">TERASA ~35 m² (dengta dalis ~2 m)</text>
+<rect x="157.8" y="974.4" width="100.8" height="42.0" rx="4" fill="#fff" stroke="#8a7556"/>
+<circle cx="174.6" cy="963.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="174.6" cy="1026.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="208.2" cy="963.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="208.2" cy="1026.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="241.8" cy="963.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="241.8" cy="1026.9" r="7" fill="#fff" stroke="#8a7556"/>
+<rect x="330.0" y="1033.1999999999998" width="29.4" height="50.4" rx="5" fill="#fff" stroke="#8a7556"/>
+<rect x="380.40000000000003" y="1033.1999999999998" width="29.4" height="50.4" rx="5" fill="#fff" stroke="#8a7556"/>
+<rect x="430.8" y="1033.1999999999998" width="29.4" height="50.4" rx="5" fill="#fff" stroke="#8a7556"/>
+<rect x="120.0" y="420.0" width="634.2" height="504.0" fill="#fbf1df" stroke="none" stroke-width="0" />
+<rect x="120.0" y="420.0" width="156.5" height="160.6" fill="#e6effa" stroke="none" stroke-width="0" />
+<rect x="284.9" y="420.0" width="140.7" height="160.6" fill="#e6effa" stroke="none" stroke-width="0" />
+<rect x="433.9" y="420.0" width="86.1" height="143.8" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<rect x="528.5" y="420.0" width="132.3" height="143.8" fill="#ececec" stroke="none" stroke-width="0" />
+<rect x="669.1" y="420.0" width="85.0" height="143.8" fill="#ececec" stroke="none" stroke-width="0" />
+<rect x="120.0" y="589.0" width="110.2" height="195.3" fill="#e6effa" stroke="none" stroke-width="0" />
+<rect x="238.7" y="589.0" width="86.1" height="100.8" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<rect x="333.1" y="589.0" width="92.4" height="100.8" fill="#dff2f1" stroke="none" stroke-width="0" />
+<rect x="638.7" y="837.9" width="115.5" height="86.1" fill="#eee7f7" stroke="none" stroke-width="0" />
+<rect x="638.7" y="734.0" width="115.5" height="95.6" fill="#dff2f1" stroke="none" stroke-width="0" />
+<rect x="478.1" y="734.0" width="152.2" height="190.1" fill="#eee7f7" stroke="none" stroke-width="0" />
+<path d="M99.0,399.0 H775.1999999999999 V945.0 H99.0 Z M120,420 V924.0 H754.1999999999999 V420 Z" fill="#3a3a3a" fill-rule="evenodd"/>
+<path d="M99.0,399.0 H775.1999999999999 V945.0 H99.0 Z M111.6,411.6 V932.4 H762.5999999999999 V411.6 Z" fill="#8a8a8a" fill-rule="evenodd"/>
+<rect x="120.0" y="580.6" width="313.9" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="425.6" y="563.9" width="328.6" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="276.5" y="420.0" width="8.4" height="160.6" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="425.6" y="420.0" width="8.4" height="262.2" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="520.0" y="420.0" width="8.4" height="143.8" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="660.8" y="420.0" width="8.4" height="143.8" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="230.2" y="589.0" width="8.4" height="203.7" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="120.0" y="784.4" width="118.7" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="324.8" y="589.0" width="8.4" height="109.2" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="324.8" y="689.8" width="93.1" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="485.7" y="725.5" width="268.5" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="469.6" y="741.6" width="8.4" height="182.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="630.3" y="734.0" width="8.4" height="190.1" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="638.7" y="829.5" width="115.5" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<polygon points="417.9,689.8 425.6,682.2 433.9,682.2 433.9,685.7 421.3,698.2 417.9,698.2" fill="#4a4a4a"/>
+<polygon points="482.2,725.5 485.7,725.5 485.7,734.0 478.1,741.6 469.6,741.6 469.6,738.2" fill="#4a4a4a"/>
+<rect x="145.2" y="399.0" width="92.4" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="145.2" y="399.0" width="92.4" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="145.2" y1="401.5" x2="237.6" y2="401.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="145.2" y1="404.9" x2="237.6" y2="404.9" stroke="#3c8dd6" stroke-width="2" />
+<line x1="145.2" y1="399.0" x2="145.2" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="237.6" y1="399.0" x2="237.6" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="145.2" y1="411.6" x2="237.6" y2="411.6" stroke="#aaa" stroke-width="0.8" />
+<line x1="145.2" y1="411.6" x2="145.2" y2="420.0" stroke="#999" stroke-width="0.8" />
+<line x1="237.6" y1="411.6" x2="237.6" y2="420.0" stroke="#999" stroke-width="0.8" />
+<rect x="325.8" y="399.0" width="84.0" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="325.8" y="399.0" width="84.0" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="325.8" y1="401.5" x2="409.8" y2="401.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="325.8" y1="404.9" x2="409.8" y2="404.9" stroke="#3c8dd6" stroke-width="2" />
+<line x1="325.8" y1="399.0" x2="325.8" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="409.8" y1="399.0" x2="409.8" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="325.8" y1="411.6" x2="409.8" y2="411.6" stroke="#aaa" stroke-width="0.8" />
+<line x1="325.8" y1="411.6" x2="325.8" y2="420.0" stroke="#999" stroke-width="0.8" />
+<line x1="409.8" y1="411.6" x2="409.8" y2="420.0" stroke="#999" stroke-width="0.8" />
+<rect x="563.1" y="399.0" width="67.2" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="563.1" y="399.0" width="67.2" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="563.1" y1="401.5" x2="630.3" y2="401.5" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="563.1" y1="404.9" x2="630.3" y2="404.9" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="563.1" y1="399.0" x2="563.1" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="630.3" y1="399.0" x2="630.3" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="563.1" y1="411.6" x2="630.3" y2="411.6" stroke="#aaa" stroke-width="0.8" />
+<line x1="563.1" y1="411.6" x2="563.1" y2="420.0" stroke="#999" stroke-width="0.8" />
+<line x1="630.3" y1="411.6" x2="630.3" y2="420.0" stroke="#999" stroke-width="0.8" />
+<rect x="99.0" y="638.4" width="21.0" height="84.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="99.0" y="638.4" width="12.6" height="84.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="101.5" y1="638.4" x2="101.5" y2="722.4" stroke="#3c8dd6" stroke-width="2" />
+<line x1="104.9" y1="638.4" x2="104.9" y2="722.4" stroke="#3c8dd6" stroke-width="2" />
+<line x1="99.0" y1="638.4" x2="111.6" y2="638.4" stroke="#333" stroke-width="1.4" />
+<line x1="99.0" y1="722.4" x2="111.6" y2="722.4" stroke="#333" stroke-width="1.4" />
+<line x1="111.6" y1="638.4" x2="111.6" y2="722.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="111.6" y1="638.4" x2="120.0" y2="638.4" stroke="#999" stroke-width="0.8" />
+<line x1="111.6" y1="722.4" x2="120.0" y2="722.4" stroke="#999" stroke-width="0.8" />
+<rect x="99.0" y="806.4" width="21.0" height="107.1" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="99.0" y="806.4" width="12.6" height="107.1" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="101.5" y1="806.4" x2="101.5" y2="913.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="104.9" y1="806.4" x2="104.9" y2="913.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="99.0" y1="806.4" x2="111.6" y2="806.4" stroke="#333" stroke-width="1.4" />
+<line x1="99.0" y1="913.5" x2="111.6" y2="913.5" stroke="#333" stroke-width="1.4" />
+<line x1="111.6" y1="806.4" x2="111.6" y2="913.5" stroke="#aaa" stroke-width="0.8" />
+<line x1="111.6" y1="806.4" x2="120.0" y2="806.4" stroke="#999" stroke-width="0.8" />
+<line x1="111.6" y1="913.5" x2="120.0" y2="913.5" stroke="#999" stroke-width="0.8" />
+<rect x="136.8" y="924.0" width="149.1" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="136.8" y="932.4" width="149.1" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="136.8" y1="942.5" x2="285.9" y2="942.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="136.8" y1="939.1" x2="285.9" y2="939.1" stroke="#3c8dd6" stroke-width="2" />
+<line x1="136.8" y1="945.0" x2="136.8" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="285.9" y1="945.0" x2="285.9" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="136.8" y1="932.4" x2="285.9" y2="932.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="136.8" y1="932.4" x2="136.8" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="285.9" y1="932.4" x2="285.9" y2="924.0" stroke="#999" stroke-width="0.8" />
+<rect x="296.4" y="924.0" width="155.4" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="296.4" y="932.4" width="155.4" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="296.4" y1="942.5" x2="378.3" y2="942.5" stroke="#3c8dd6" stroke-width="2.6" />
+<line x1="369.9" y1="939.1" x2="451.8" y2="939.1" stroke="#3c8dd6" stroke-width="2.6" />
+<line x1="296.4" y1="945.0" x2="296.4" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="451.8" y1="945.0" x2="451.8" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="296.4" y1="932.4" x2="451.8" y2="932.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="296.4" y1="932.4" x2="296.4" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="451.8" y1="932.4" x2="451.8" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="313.2" y1="955.5" x2="363.6" y2="955.5" stroke="#3c8dd6" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="374.1" y="959.7" font-size="7" font-weight="bold" fill="#2a6fa8" text-anchor="start">stumdomos durys į terasą</text>
+<rect x="754.2" y="747.6" width="21.0" height="46.2" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="762.6" y="747.6" width="12.6" height="46.2" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="772.7" y1="747.6" x2="772.7" y2="793.8" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="769.3" y1="747.6" x2="769.3" y2="793.8" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="775.2" y1="747.6" x2="762.6" y2="747.6" stroke="#333" stroke-width="1.4" />
+<line x1="775.2" y1="793.8" x2="762.6" y2="793.8" stroke="#333" stroke-width="1.4" />
+<line x1="762.6" y1="747.6" x2="762.6" y2="793.8" stroke="#aaa" stroke-width="0.8" />
+<line x1="762.6" y1="747.6" x2="754.2" y2="747.6" stroke="#999" stroke-width="0.8" />
+<line x1="762.6" y1="793.8" x2="754.2" y2="793.8" stroke="#999" stroke-width="0.8" />
+<rect x="498.0" y="924.0" width="109.2" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="498.0" y="932.4" width="109.2" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="498.0" y1="942.5" x2="607.2" y2="942.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="498.0" y1="939.1" x2="607.2" y2="939.1" stroke="#3c8dd6" stroke-width="2" />
+<line x1="498.0" y1="945.0" x2="498.0" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="607.2" y1="945.0" x2="607.2" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="498.0" y1="932.4" x2="607.2" y2="932.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="498.0" y1="932.4" x2="498.0" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="607.2" y1="932.4" x2="607.2" y2="924.0" stroke="#999" stroke-width="0.8" />
+<rect x="754.2" y="619.5" width="21.0" height="89.2" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="762.6" y="619.5" width="12.6" height="89.2" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="772.7" y1="619.5" x2="772.7" y2="708.8" stroke="#3c8dd6" stroke-width="2" />
+<line x1="769.3" y1="619.5" x2="769.3" y2="708.8" stroke="#3c8dd6" stroke-width="2" />
+<line x1="775.2" y1="619.5" x2="762.6" y2="619.5" stroke="#333" stroke-width="1.4" />
+<line x1="775.2" y1="708.8" x2="762.6" y2="708.8" stroke="#333" stroke-width="1.4" />
+<line x1="762.6" y1="619.5" x2="762.6" y2="708.8" stroke="#aaa" stroke-width="0.8" />
+<line x1="762.6" y1="619.5" x2="754.2" y2="619.5" stroke="#999" stroke-width="0.8" />
+<line x1="762.6" y1="708.8" x2="754.2" y2="708.8" stroke="#999" stroke-width="0.8" />
+<rect x="462.3" y="399.0" width="37.8" height="21.0" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<rect x="462.3" y="399.0" width="2.1" height="12.6" fill="#333" stroke="none" stroke-width="0" />
+<rect x="498.0" y="399.0" width="2.1" height="12.6" fill="#333" stroke="none" stroke-width="0" />
+<line x1="464.4" y1="406.1" x2="498.0" y2="406.1" stroke="#999" stroke-width="1" />
+<line x1="465.2" y1="401.1" x2="465.2" y2="368.3" stroke="#333" stroke-width="1.8" />
+<path d="M465.24,368.34000000000003 A32.8,32.8 0 0 1 498.0,401.1" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="439.2" y="399.0" width="23.1" height="21.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="439.2" y1="401.5" x2="462.3" y2="401.5" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="439.2" y1="404.9" x2="462.3" y2="404.9" stroke="#3c8dd6" stroke-width="1.4" />
+<rect x="439.2" y="399.0" width="1.3" height="21.0" fill="#333" stroke="none" stroke-width="0" />
+<line x1="439.2" y1="411.6" x2="462.3" y2="411.6" stroke="#bbb" stroke-width="0.8" />
+<rect x="519.6" y="495.6" width="9.2" height="37.8" fill="#ececec" stroke="none" stroke-width="0" />
+<rect x="519.0" y="495.6" width="10.5" height="1.7" fill="#333" stroke="none" stroke-width="0" />
+<rect x="519.0" y="531.7" width="10.5" height="1.7" fill="#333" stroke="none" stroke-width="0" />
+<line x1="529.9" y1="497.3" x2="564.4" y2="497.3" stroke="#333" stroke-width="1.8" />
+<path d="M564.36,497.28 A34.4,34.4 0 0 1 529.9200000000001,531.72" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="462.3" y="563.4" width="37.8" height="9.2" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<line x1="462.3" y1="568.0" x2="462.3" y2="530.2" stroke="#333" stroke-width="1.6" />
+<path d="M462.3,530.2 A37.8,37.8 0 0 1 500.1,568.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="690.4" y="563.4" width="33.6" height="9.2" fill="#ececec" stroke="none" stroke-width="0" />
+<line x1="690.4" y1="568.0" x2="690.4" y2="534.4" stroke="#333" stroke-width="1.6" />
+<path d="M690.4,534.4 A33.6,33.6 0 0 1 724.0,568.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="241.0" y="580.2" width="32.8" height="9.2" fill="#e6effa" stroke="none" stroke-width="0" />
+<line x1="273.7" y1="584.9" x2="273.7" y2="552.1" stroke="#333" stroke-width="1.6" />
+<path d="M273.7,552.1 A32.8,32.8 0 0 0 241.0,584.9" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="288.0" y="580.2" width="33.6" height="9.2" fill="#e6effa" stroke="none" stroke-width="0" />
+<line x1="288.0" y1="584.9" x2="288.0" y2="551.2" stroke="#333" stroke-width="1.6" />
+<path d="M288.0,551.2 A33.6,33.6 0 0 1 321.6,584.9" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="229.8" y="622.6" width="9.2" height="33.6" fill="#e6effa" stroke="none" stroke-width="0" />
+<line x1="234.4" y1="656.2" x2="200.9" y2="656.2" stroke="#333" stroke-width="1.6" />
+<path d="M200.9,656.2 A33.6,33.6 0 0 1 234.4,622.6" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="324.3" y="596.4" width="9.2" height="33.6" fill="#dff2f1" stroke="none" stroke-width="0" />
+<line x1="328.9" y1="596.4" x2="362.5" y2="596.4" stroke="#333" stroke-width="1.6" />
+<path d="M362.5,596.4 A33.6,33.6 0 0 1 328.9,630.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="565.2" y="725.1" width="33.6" height="9.2" fill="#eee7f7" stroke="none" stroke-width="0" />
+<line x1="565.2" y1="729.8" x2="565.2" y2="763.4" stroke="#333" stroke-width="1.6" />
+<path d="M565.2,763.4 A33.6,33.6 0 0 0 598.8,729.8" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="629.9" y="764.4" width="9.2" height="33.6" fill="#dff2f1" stroke="none" stroke-width="0" />
+<line x1="634.5" y1="798.0" x2="600.9" y2="798.0" stroke="#333" stroke-width="1.6" />
+<path d="M600.9,798.0 A33.6,33.6 0 0 1 634.5,764.4" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="629.9" y="882.0" width="9.2" height="33.6" fill="#eee7f7" stroke="none" stroke-width="0" />
+<line x1="634.5" y1="915.6" x2="600.9" y2="915.6" stroke="#333" stroke-width="1.6" />
+<path d="M600.9,915.6 A33.6,33.6 0 0 1 634.5,882.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<line x1="120.0" y1="433.4" x2="276.5" y2="433.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="117.1" y1="436.4" x2="122.9" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="120.0" y1="429.2" x2="120.0" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="273.5" y1="436.4" x2="279.4" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="276.5" y1="429.2" x2="276.5" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="198.2" y="430.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">3,73</text>
+<line x1="133.4" y1="420.0" x2="133.4" y2="580.6" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="130.5" y1="422.9" x2="136.4" y2="417.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="129.2" y1="420.0" x2="137.6" y2="420.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="130.5" y1="583.6" x2="136.4" y2="577.7" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="129.2" y1="580.6" x2="137.6" y2="580.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="129.4" y="500.3" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 129.4 500.3)">3,82</text>
+<text x="204.5" y="500.3" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Vaiko 1</text>
+<text x="204.5" y="516.3" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">14,2 m²</text>
+<line x1="284.9" y1="433.4" x2="425.6" y2="433.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="281.9" y1="436.4" x2="287.8" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="284.9" y1="429.2" x2="284.9" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="422.6" y1="436.4" x2="428.5" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="425.6" y1="429.2" x2="425.6" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="355.2" y="430.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">3,35</text>
+<line x1="298.3" y1="420.0" x2="298.3" y2="580.6" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="295.4" y1="422.9" x2="301.2" y2="417.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="294.1" y1="420.0" x2="302.5" y2="420.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="295.4" y1="583.6" x2="301.2" y2="577.7" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="294.1" y1="580.6" x2="302.5" y2="580.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="294.3" y="500.3" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 294.3 500.3)">3,82</text>
+<text x="361.5" y="500.3" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Vaiko 2</text>
+<text x="361.5" y="516.3" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">12,8 m²</text>
+<line x1="433.9" y1="433.4" x2="520.0" y2="433.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="431.0" y1="436.4" x2="436.9" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="433.9" y1="429.2" x2="433.9" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="517.1" y1="436.4" x2="523.0" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="520.0" y1="429.2" x2="520.0" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="477.0" y="430.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">2,05</text>
+<line x1="447.4" y1="420.0" x2="447.4" y2="563.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="444.4" y1="422.9" x2="450.3" y2="417.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="443.2" y1="420.0" x2="451.6" y2="420.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="444.4" y1="566.8" x2="450.3" y2="560.9" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="443.2" y1="563.9" x2="451.6" y2="563.9" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="443.4" y="491.9" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 443.4 491.9)">3,42</text>
+<text x="483.3" y="491.9" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Prieškamb.</text>
+<text x="483.3" y="507.9" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">7,0 m²</text>
+<line x1="528.5" y1="433.4" x2="660.8" y2="433.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="525.5" y1="436.4" x2="531.4" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="528.5" y1="429.2" x2="528.5" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="657.8" y1="436.4" x2="663.7" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="660.8" y1="429.2" x2="660.8" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="594.6" y="430.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">3,15</text>
+<line x1="541.9" y1="420.0" x2="541.9" y2="563.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="539.0" y1="422.9" x2="544.8" y2="417.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="537.7" y1="420.0" x2="546.1" y2="420.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="539.0" y1="566.8" x2="544.8" y2="560.9" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="537.7" y1="563.9" x2="546.1" y2="563.9" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="537.9" y="491.9" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 537.9 491.9)">3,42</text>
+<text x="600.9" y="491.9" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Katilinė</text>
+<text x="600.9" y="507.9" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">10,8 m²</text>
+<line x1="669.1" y1="433.4" x2="754.2" y2="433.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="666.2" y1="436.4" x2="672.1" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="669.1" y1="429.2" x2="669.1" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="751.3" y1="436.4" x2="757.1" y2="430.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="754.2" y1="429.2" x2="754.2" y2="437.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="711.7" y="430.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">2,03</text>
+<line x1="682.6" y1="420.0" x2="682.6" y2="563.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="679.6" y1="422.9" x2="685.5" y2="417.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="678.4" y1="420.0" x2="686.8" y2="420.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="679.6" y1="566.8" x2="685.5" y2="560.9" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="678.4" y1="563.9" x2="686.8" y2="563.9" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="678.6" y="491.9" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 678.6 491.9)">3,42</text>
+<text x="718.0" y="491.9" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Sandėl.</text>
+<text x="718.0" y="507.9" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">6,9 m²</text>
+<line x1="120.0" y1="602.5" x2="230.2" y2="602.5" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="117.1" y1="605.4" x2="122.9" y2="599.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="120.0" y1="598.3" x2="120.0" y2="606.7" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="227.3" y1="605.4" x2="233.2" y2="599.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="230.2" y1="598.3" x2="230.2" y2="606.7" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="175.1" y="599.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">2,62</text>
+<line x1="133.4" y1="589.0" x2="133.4" y2="784.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="130.5" y1="592.0" x2="136.4" y2="586.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="129.2" y1="589.0" x2="137.6" y2="589.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="130.5" y1="787.3" x2="136.4" y2="781.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="129.2" y1="784.4" x2="137.6" y2="784.4" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="129.4" y="686.7" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 129.4 686.7)">4,65</text>
+<text x="181.4" y="686.7" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Vaiko 3</text>
+<text x="181.4" y="702.7" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">12,2 m²</text>
+<line x1="238.7" y1="602.5" x2="324.8" y2="602.5" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="235.7" y1="605.4" x2="241.6" y2="599.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="238.7" y1="598.3" x2="238.7" y2="606.7" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="321.8" y1="605.4" x2="327.7" y2="599.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="324.8" y1="598.3" x2="324.8" y2="606.7" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="281.7" y="599.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">2,05</text>
+<line x1="252.1" y1="589.0" x2="252.1" y2="689.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="249.2" y1="592.0" x2="255.0" y2="586.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="247.9" y1="589.0" x2="256.3" y2="589.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="249.2" y1="692.8" x2="255.0" y2="686.9" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="247.9" y1="689.9" x2="256.3" y2="689.9" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="248.1" y="639.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 248.1 639.5)">2,40</text>
+<text x="288.0" y="639.5" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Holas</text>
+<text x="288.0" y="655.4" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">4,9 m²</text>
+<line x1="333.1" y1="602.5" x2="425.6" y2="602.5" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="330.2" y1="605.4" x2="336.1" y2="599.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="333.1" y1="598.3" x2="333.1" y2="606.7" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="422.6" y1="605.4" x2="428.5" y2="599.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="425.6" y1="598.3" x2="425.6" y2="606.7" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="379.3" y="599.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">2,20</text>
+<line x1="346.6" y1="589.0" x2="346.6" y2="689.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="343.6" y1="592.0" x2="349.5" y2="586.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="342.4" y1="589.0" x2="350.8" y2="589.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="343.6" y1="692.8" x2="349.5" y2="686.9" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="342.4" y1="689.9" x2="350.8" y2="689.9" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="342.6" y="639.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 342.6 639.5)">2,40</text>
+<text x="385.7" y="639.5" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Vonia 2</text>
+<text x="385.7" y="655.4" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">5,3 m²</text>
+<line x1="638.7" y1="851.3" x2="754.2" y2="851.3" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="635.8" y1="854.3" x2="641.6" y2="848.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="638.7" y1="847.1" x2="638.7" y2="855.5" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="751.3" y1="854.3" x2="757.1" y2="848.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="754.2" y1="847.1" x2="754.2" y2="855.5" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="696.4" y="848.4" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">2,75</text>
+<line x1="652.1" y1="837.9" x2="652.1" y2="924.0" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="649.2" y1="840.8" x2="655.1" y2="835.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="647.9" y1="837.9" x2="656.3" y2="837.9" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="649.2" y1="926.9" x2="655.1" y2="921.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="647.9" y1="924.0" x2="656.3" y2="924.0" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="648.1" y="881.0" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 648.1 881.0)">2,05</text>
+<text x="702.8" y="881.0" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Drabužinė</text>
+<text x="702.8" y="896.9" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">5,6 m²</text>
+<line x1="638.7" y1="747.4" x2="754.2" y2="747.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="635.8" y1="750.3" x2="641.6" y2="744.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="638.7" y1="743.2" x2="638.7" y2="751.6" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="751.3" y1="750.3" x2="757.1" y2="744.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="754.2" y1="743.2" x2="754.2" y2="751.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="696.4" y="744.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">2,75</text>
+<line x1="652.1" y1="734.0" x2="652.1" y2="829.5" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="649.2" y1="736.9" x2="655.1" y2="731.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="647.9" y1="734.0" x2="656.3" y2="734.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="649.2" y1="832.4" x2="655.1" y2="826.6" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="647.9" y1="829.5" x2="656.3" y2="829.5" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="648.1" y="781.7" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 648.1 781.7)">2,28</text>
+<text x="702.8" y="781.7" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Vonia</text>
+<text x="702.8" y="797.7" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">6,3 m²</text>
+<line x1="478.1" y1="747.4" x2="630.3" y2="747.4" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="475.1" y1="750.3" x2="481.0" y2="744.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="478.1" y1="743.2" x2="478.1" y2="751.6" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="627.4" y1="750.3" x2="633.2" y2="744.5" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="630.3" y1="743.2" x2="630.3" y2="751.6" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="554.2" y="744.5" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">3,62</text>
+<line x1="491.5" y1="734.0" x2="491.5" y2="924.0" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="488.6" y1="736.9" x2="494.4" y2="731.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="487.3" y1="734.0" x2="495.7" y2="734.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="488.6" y1="926.9" x2="494.4" y2="921.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="487.3" y1="924.0" x2="495.7" y2="924.0" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="487.5" y="829.0" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 487.5 829.0)">4,53</text>
+<text x="560.5" y="829.0" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Tėvų miegamasis</text>
+<text x="560.5" y="844.9" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">16,4 m²</text>
+<line x1="120.0" y1="909.3" x2="469.6" y2="909.3" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="117.1" y1="912.2" x2="122.9" y2="906.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="120.0" y1="905.1" x2="120.0" y2="913.5" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="466.7" y1="912.2" x2="472.6" y2="906.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="469.6" y1="905.1" x2="469.6" y2="913.5" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="294.8" y="906.4" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">8,32</text>
+<line x1="409.8" y1="698.2" x2="409.8" y2="924.0" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="406.9" y1="701.2" x2="412.7" y2="695.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="405.6" y1="698.2" x2="414.0" y2="698.2" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="406.9" y1="926.9" x2="412.7" y2="921.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="405.6" y1="924.0" x2="414.0" y2="924.0" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="405.8" y="811.1" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 405.8 811.1)">5,38</text>
+<text x="288.0" y="848.4" font-size="10" font-weight="bold" fill="#222" text-anchor="middle">Svetainė</text>
+<text x="288.0" y="864.4" font-size="9" font-weight="normal" fill="#555" text-anchor="middle">~32 m²</text>
+<line x1="433.9" y1="585.9" x2="754.2" y2="585.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="431.0" y1="588.8" x2="436.9" y2="583.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="433.9" y1="581.7" x2="433.9" y2="590.1" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="751.3" y1="588.8" x2="757.1" y2="583.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="754.2" y1="581.7" x2="754.2" y2="590.1" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="594.1" y="583.0" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">7,62</text>
+<line x1="716.4" y1="572.2" x2="716.4" y2="725.5" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="713.5" y1="575.2" x2="719.3" y2="569.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="712.2" y1="572.2" x2="720.6" y2="572.2" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="713.5" y1="728.5" x2="719.3" y2="722.6" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="712.2" y1="725.5" x2="720.6" y2="725.5" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="712.4" y="648.9" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 712.4 648.9)">3,65</text>
+<text x="535.8" y="655.2" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Virtuvė + valgomasis</text>
+<text x="535.8" y="671.2" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">~28 m²</text>
+<rect x="628.2" y="573.3" width="33.6" height="67.2" fill="#ffffff" stroke="#9a9a9a" stroke-width="1" />
+<rect x="605.1" y="697.2" width="149.1" height="27.3" fill="#ffffff" stroke="#9a9a9a" stroke-width="1" />
+<rect x="726.9" y="573.3" width="27.3" height="123.9" fill="#ffffff" stroke="#9a9a9a" stroke-width="1" />
+<rect x="605.1" y="697.2" width="25.2" height="27.3" fill="#f7efe2" stroke="#9a9a9a" stroke-width="1" />
+<text x="617.7" y="709.0" font-size="5" font-weight="normal" fill="#777" text-anchor="middle">orkaitė</text>
+<rect x="658.6" y="698.0" width="25.2" height="23.5" fill="none" stroke="#c0392b" stroke-width="1.3" />
+<text x="671.2" y="709.0" font-size="5" font-weight="bold" fill="#c0392b" text-anchor="middle">viryklė</text>
+<text x="645.0" y="588.0" font-size="7" font-weight="bold" fill="#555" text-anchor="middle">sala</text>
+<line x1="628.2" y1="630.0" x2="661.8" y2="630.0" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="625.3" y1="632.9" x2="631.1" y2="627.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="628.2" y1="625.8" x2="628.2" y2="634.2" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="658.9" y1="632.9" x2="664.7" y2="627.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="661.8" y1="625.8" x2="661.8" y2="634.2" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="645.0" y="627.1" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">0,80</text>
+<line x1="655.5" y1="573.3" x2="655.5" y2="640.5" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="652.6" y1="576.2" x2="658.4" y2="570.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="651.3" y1="573.3" x2="659.7" y2="573.3" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="652.6" y1="643.4" x2="658.4" y2="637.6" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="651.3" y1="640.5" x2="659.7" y2="640.5" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="651.5" y="606.9" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 651.5 606.9)">1,60</text>
+<line x1="645.0" y1="640.5" x2="645.0" y2="697.2" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="642.1" y1="643.4" x2="647.9" y2="637.6" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="640.8" y1="640.5" x2="649.2" y2="640.5" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="642.1" y1="700.1" x2="647.9" y2="694.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="640.8" y1="697.2" x2="649.2" y2="697.2" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="641.0" y="668.9" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 641.0 668.9)">1,35</text>
+<line x1="661.8" y1="609.0" x2="726.9" y2="609.0" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="658.9" y1="611.9" x2="664.7" y2="606.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="661.8" y1="604.8" x2="661.8" y2="613.2" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="724.0" y1="611.9" x2="729.8" y2="606.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="726.9" y1="604.8" x2="726.9" y2="613.2" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="694.4" y="606.1" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">1,55</text>
+<line x1="630.3" y1="690.9" x2="658.6" y2="690.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="627.4" y1="693.8" x2="633.2" y2="688.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="630.3" y1="686.7" x2="630.3" y2="695.1" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="655.7" y1="693.8" x2="661.6" y2="688.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="658.6" y1="686.7" x2="658.6" y2="695.1" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="644.5" y="688.0" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">0,68</text>
+<line x1="683.9" y1="690.9" x2="726.9" y2="690.9" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="680.9" y1="693.8" x2="686.8" y2="688.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="683.9" y1="686.7" x2="683.9" y2="695.1" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="724.0" y1="693.8" x2="729.8" y2="688.0" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="726.9" y1="686.7" x2="726.9" y2="695.1" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="705.4" y="688.0" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">1,02</text>
+<line x1="605.1" y1="720.3" x2="754.2" y2="720.3" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="602.2" y1="723.2" x2="608.0" y2="717.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="605.1" y1="716.1" x2="605.1" y2="724.5" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="751.3" y1="723.2" x2="757.1" y2="717.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="754.2" y1="716.1" x2="754.2" y2="724.5" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="679.6" y="717.4" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">3,55</text>
+<line x1="747.9" y1="573.3" x2="747.9" y2="697.2" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="745.0" y1="576.2" x2="750.8" y2="570.4" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="743.7" y1="573.3" x2="752.1" y2="573.3" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="745.0" y1="700.1" x2="750.8" y2="694.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="743.7" y1="697.2" x2="752.1" y2="697.2" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="743.9" y="635.2" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 743.9 635.2)">rytinis 2,95</text>
+<text x="740.8" y="583.8" font-size="5" font-weight="bold" fill="#1f5fa8" text-anchor="end">gylis 0,60</text>
+<line x1="99.0" y1="1138.2" x2="775.2" y2="1138.2" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="96.1" y1="1141.1" x2="101.9" y2="1135.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="99.0" y1="1134.0" x2="99.0" y2="1142.4" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="772.3" y1="1141.1" x2="778.1" y2="1135.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="775.2" y1="1134.0" x2="775.2" y2="1142.4" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="437.1" y="1135.3" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">16,10 (išorė)</text>
+<line x1="61.2" y1="399.0" x2="61.2" y2="945.0" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="58.3" y1="401.9" x2="64.1" y2="396.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="57.0" y1="399.0" x2="65.4" y2="399.0" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="58.3" y1="947.9" x2="64.1" y2="942.1" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="57.0" y1="945.0" x2="65.4" y2="945.0" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="57.2" y="672.0" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle" transform="rotate(-90 57.2 672.0)">13,00 (išorė)</text>
+<line x1="120.0" y1="1159.2" x2="754.2" y2="1159.2" stroke="#1f5fa8" stroke-width="1.1" />
+<line x1="117.1" y1="1162.1" x2="122.9" y2="1156.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="120.0" y1="1155.0" x2="120.0" y2="1163.4" stroke="#1f5fa8" stroke-width="0.8" />
+<line x1="751.3" y1="1162.1" x2="757.1" y2="1156.3" stroke="#1f5fa8" stroke-width="1.4" />
+<line x1="754.2" y1="1155.0" x2="754.2" y2="1163.4" stroke="#1f5fa8" stroke-width="0.8" />
+<text x="437.1" y="1156.3" font-size="7" font-weight="bold" fill="#1f5fa8" text-anchor="middle">15,10 (vidus)</text>
+<rect x="230.2" y="725.5" width="259.4" height="8.4" fill="#c0392b" stroke="#c0392b" stroke-width="1" fill-opacity="0.18" stroke-dasharray="10 5"/>
+<line x1="427.7" y1="692.0" x2="475.9" y2="731.8" stroke="#c0392b" stroke-width="2" />
+<text x="445.5" y="716.1" font-size="9" font-weight="bold" fill="#c0392b" text-anchor="middle">≈1,49</text>
+<text x="414.0" y="711.9" font-size="6" font-weight="bold" fill="#c0392b" text-anchor="end">nuožulnos 45°, 30 cm</text>
+<text x="363.6" y="722.4" font-size="8" font-weight="bold" fill="#c0392b" text-anchor="middle">sija 200×450, ~6,2 m</text>
+<path d="M246.0,197.39999999999998 L231.3,247.79999999999998 L246.0,235.2 L260.70000000000005,247.79999999999998 Z" fill="#333"/>
+<text x="246.0" y="191.1" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">Š</text>
+<rect x="52.8" y="117.6" width="42.0" height="6.3" fill="#333" stroke="#333" stroke-width="0.8" />
+<rect x="94.8" y="117.6" width="42.0" height="6.3" fill="#fff" stroke="#333" stroke-width="0.8" />
+<rect x="136.8" y="117.6" width="42.0" height="6.3" fill="#333" stroke="#333" stroke-width="0.8" />
+<rect x="178.8" y="117.6" width="42.0" height="6.3" fill="#fff" stroke="#333" stroke-width="0.8" />
+<rect x="220.8" y="117.6" width="42.0" height="6.3" fill="#333" stroke="#333" stroke-width="0.8" />
+<text x="52.8" y="113.4" font-size="8" font-weight="normal" fill="#333" text-anchor="middle">0</text>
+<text x="262.8" y="113.4" font-size="8" font-weight="normal" fill="#333" text-anchor="middle">5 m</text>
+<text x="40" y="44" font-size="23" font-weight="bold" fill="#222">Kompaktiškas vieno aukšto namas — matmenų planas (39 variantas)</text>
+<text x="40" y="70" font-size="13" fill="#555">Vidaus matmenys 15,1 × 12,0 m · išorės 16,1 × 13,0 m · naudingas plotas ~169 m² · vidinės sienos 200 mm silikatas, lauko 200 mm silikatas + 300 mm šiltinimas</text>
+<rect x="1090.2" y="96" width="434.79999999999995" height="1064" rx="8" fill="#fafafa" stroke="#ddd"/>
+<text x="1106.2" y="136" font-size="12" font-weight="bold" fill="#9a6a1e">DIENOS ZONA</text>
+<text x="1106.2" y="154" font-size="11.5" font-weight="normal" fill="#333">Virtuvė</text>
+<text x="1509" y="154" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~15 m²</text>
+<text x="1106.2" y="173" font-size="11.5" font-weight="normal" fill="#333">Valgomasis + praėjimai</text>
+<text x="1509" y="173" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~16 m²</text>
+<text x="1106.2" y="192" font-size="11.5" font-weight="normal" fill="#333">Svetainė</text>
+<text x="1509" y="192" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~32 m²</text>
+<text x="1106.2" y="211" font-size="11.5" font-weight="bold" fill="#333">  Bendra erdvė iš viso</text>
+<text x="1509" y="211" font-size="11.5" font-weight="bold" fill="#333" text-anchor="end">~67 m²</text>
+<text x="1106.2" y="230" font-size="11.5" font-weight="normal" fill="#333">Prieškambaris</text>
+<text x="1509" y="230" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">7,0 m²</text>
+<text x="1106.2" y="249" font-size="11.5" font-weight="normal" fill="#333">Sandėliukas</text>
+<text x="1509" y="249" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">6,9 m²</text>
+<text x="1106.2" y="268" font-size="11.5" font-weight="normal" fill="#333">Katilinė / skalbykla</text>
+<text x="1509" y="268" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">10,8 m²</text>
+<text x="1106.2" y="295" font-size="12" font-weight="bold" fill="#9a6a1e">TĖVŲ ZONA</text>
+<text x="1106.2" y="313" font-size="11.5" font-weight="normal" fill="#333">Miegamasis</text>
+<text x="1509" y="313" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">16,4 m²</text>
+<text x="1106.2" y="332" font-size="11.5" font-weight="normal" fill="#333">Drabužinė</text>
+<text x="1509" y="332" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">5,6 m²</text>
+<text x="1106.2" y="351" font-size="11.5" font-weight="normal" fill="#333">Vonia</text>
+<text x="1509" y="351" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">6,3 m²</text>
+<text x="1106.2" y="378" font-size="12" font-weight="bold" fill="#9a6a1e">VAIKŲ ZONA</text>
+<text x="1106.2" y="396" font-size="11.5" font-weight="normal" fill="#333">Vaikų kambariai</text>
+<text x="1509" y="396" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">14,2 / 12,8 / 12,2 m²</text>
+<text x="1106.2" y="415" font-size="11.5" font-weight="normal" fill="#333">Vonia 2</text>
+<text x="1509" y="415" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">5,3 m²</text>
+<text x="1106.2" y="434" font-size="11.5" font-weight="normal" fill="#333">Holas</text>
+<text x="1509" y="434" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">4,9 m²</text>
+<text x="1106.2" y="453" font-size="11.5" font-weight="bold" fill="#333">IŠ VISO (naudingas)</text>
+<text x="1509" y="453" font-size="11.5" font-weight="bold" fill="#333" text-anchor="end">~169 m²</text>
+<text x="1106.2" y="472" font-size="11.5" font-weight="normal" fill="#333">Užstatymo plotas</text>
+<text x="1509" y="472" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~209 m²</text>
+<text x="1106.2" y="499" font-size="12" font-weight="bold" fill="#9a6a1e">LAUKE</text>
+<text x="1106.2" y="517" font-size="11.5" font-weight="normal" fill="#333">Terasa</text>
+<text x="1509" y="517" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~35 m²</text>
+<text x="1106.2" y="536" font-size="11.5" font-weight="normal" fill="#333">Stoginė EV</text>
+<text x="1509" y="536" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~31 m²</text>
+<text x="1106.2" y="555" font-size="11.5" font-weight="normal" fill="#333">Prieangis</text>
+<text x="1509" y="555" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~3,6 m²</text>
+<text x="1106.2" y="590" font-size="12" font-weight="bold" fill="#9a6a1e">ŽYMĖJIMAI</text>
+<line x1="1106.2" y1="604" x2="1124.2" y2="604" stroke="#3c8dd6" stroke-width="2"/><line x1="1106.2" y1="608" x2="1124.2" y2="608" stroke="#3c8dd6" stroke-width="2"/>
+<text x="1132.2" y="610" font-size="10.5" fill="#555">Langai / stiklinės durys</text>
+<rect x="1106.2" y="619" width="18" height="9" fill="#3a3a3a"/>
+<text x="1132.2" y="628" font-size="10.5" fill="#555">Lauko sienos: silikatas 200 + šiltinimas 300 mm</text>
+<rect x="1106.2" y="638" width="18" height="5" fill="#4a4a4a"/>
+<text x="1132.2" y="646" font-size="10.5" fill="#555">Vidinės sienos 200 mm (silikatas)</text>
+<line x1="1106.2" y1="660" x2="1124.2" y2="660" stroke="#c0392b" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="1132.2" y="664" font-size="10.5" fill="#555">Klijuoto medžio sija 200×450 (be kolonų)</text>
+<line x1="1106.2" y1="678" x2="1124.2" y2="678" stroke="#1f5fa8" stroke-width="1.2"/>
+<text x="1132.2" y="682" font-size="10.5" fill="#555">Kambarių vidaus matmenys, m (tarp sienų paviršių)</text>
+<text x="1106.2" y="700" font-size="10.5" fill="#555">Didžiausias tarpatramis ~5,0 m (≤ 6 m)</text>
+<text x="1106.2" y="726" font-size="10" fill="#888" font-style="italic">Koncepcinis eskizas, ne techninis projektas.</text>
+</svg>
