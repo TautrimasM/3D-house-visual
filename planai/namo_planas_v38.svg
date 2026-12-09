@@ -1,0 +1,523 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1545" height="1180" viewBox="0 0 1545 1180" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1545" height="1180" fill="#fff"/>
+<defs><pattern id="grass" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#eef5e6"/><circle cx="3" cy="3" r="0.8" fill="#cfe2bd"/><circle cx="8" cy="7" r="0.8" fill="#cfe2bd"/></pattern><pattern id="deck" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#e6d3b3"/><line x1="0" y1="0" x2="12" y2="0" stroke="#cdb48c" stroke-width="1.2"/></pattern><pattern id="gravel" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e4e4e0"/><circle cx="2" cy="2" r="0.9" fill="#c9c9c3"/><circle cx="6" cy="5" r="0.7" fill="#c9c9c3"/></pattern><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3c8dd6"/></marker></defs>
+<rect x="27.599999999999994" y="100.80000000000001" width="1024.8" height="1050.0" fill="url(#grass)" rx="6"/>
+<circle cx="57.0" cy="134.4" r="28.600244030748204" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="183.0" cy="126.0" r="26.78391632620727" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="309.0" cy="134.4" r="32.03481196691846" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="666.0" cy="134.4" r="25.960581010009196" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1035.6" cy="142.8" r="30.826761045220234" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1039.8" cy="651.0" r="29.039733627582144" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1035.6" cy="840.0" r="25.808988710134418" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="1014.6" cy="1050.0" r="30.528075198488914" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="792.0" cy="1108.8" r="25.59370441364084" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="636.6" cy="1117.2" r="29.75327967845505" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="57.0" cy="1108.8" r="25.933481947533497" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="52.8" cy="546.0" r="26.152486640110585" fill="#b9d5a0" stroke="#8fb875"/>
+<circle cx="876.0" cy="756.0" r="29.657451485996393" fill="#b9d5a0" stroke="#8fb875"/>
+<rect x="800.4" y="100.80000000000001" width="159.6" height="193.2" fill="url(#gravel)"/>
+<rect x="775.2" y="294.0" width="210.0" height="260.4" fill="url(#gravel)" stroke="#777" stroke-width="1.2" stroke-dasharray="7 4"/>
+<rect x="985.2" y="336.0" width="33.6" height="184.8" fill="#d9cfc0" stroke="#777" stroke-width="1" />
+<text x="1002.0" y="432.6" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">sand.</text>
+<rect x="970.5" y="298.2" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="970.5" y="539.7" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="970.5" y="420.0" width="10.5" height="10.5" fill="#666" stroke="none" stroke-width="0" />
+<rect x="840.3" y="315.0" width="79.8" height="197.4" rx="14" fill="#dbe7f3" stroke="#5f7fa0" stroke-width="1.5"/>
+<rect x="848.7" y="436.8" width="63.0" height="42.0" fill="#b9cde2" stroke="none" stroke-width="0" />
+<text x="880.2" y="369.6" font-size="12" font-weight="bold" fill="#5f7fa0" text-anchor="middle">EV</text>
+<rect x="775.2" y="445.2" width="12.6" height="25.2" fill="#2e8b57" stroke="none" stroke-width="0" />
+<text x="813.0" y="512.4" font-size="9" font-weight="bold" fill="#2e8b57" text-anchor="middle">⚡ krovėjas</text>
+<text x="880.2" y="283.5" font-size="10" font-weight="bold" fill="#555" text-anchor="middle">STOGINĖ EV 5×6,2 m</text>
+<rect x="817.2" y="554.4" width="126.0" height="394.8" fill="#dfe3c8" stroke="#8a8f6a" stroke-width="1" stroke-dasharray="7 4"/>
+<rect x="943.2" y="837.9" width="151.2" height="111.3" fill="#dfe3c8" stroke="#8a8f6a" stroke-width="1" stroke-dasharray="7 4"/>
+<text x="880.2" y="722.4" font-size="9" font-weight="bold" fill="#5f6640" text-anchor="middle">išvažiavimas</text>
+<text x="880.2" y="739.2" font-size="8" font-weight="normal" fill="#5f6640" text-anchor="middle">(žolė)</text>
+<path d="M880.2,768.6 V894.6 H1069.2" fill="none" stroke="#5f6640" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="523.2" y="348.6" width="252.0" height="50.4" fill="#f4efe6" stroke="none" stroke-width="0" />
+<line x1="422.4" y1="348.6" x2="775.2" y2="348.6" stroke="#8a7556" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="552.6" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="577.0" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="601.3" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="625.7" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="650.0" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="674.4" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="698.8" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="723.1" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<rect x="747.5" y="363.3" width="18.9" height="21.0" fill="#ddd8cf" stroke="#aaa" stroke-width="0.6" />
+<text x="657.6" y="338.1" font-size="8" font-weight="normal" fill="#6b5535" text-anchor="middle">stogo užlaida ~1,2 m – takas po stogu</text>
+<rect x="422.4" y="336.0" width="100.8" height="63.0" fill="#efe7da" stroke="#8a7556" stroke-width="1.2" stroke-dasharray="5 3"/>
+<rect x="426.6" y="342.3" width="14.7" height="44.1" fill="#fff" stroke="#8a7556" stroke-width="1" />
+<text x="441.3" y="354.9" font-size="8" font-weight="bold" fill="#6b5535" text-anchor="middle">Prieangis</text>
+<rect x="456.0" y="302.4" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="456.0" y="262.5" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="456.0" y="222.6" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="456.0" y="182.7" width="33.6" height="18.9" fill="#ddd8cf" stroke="#aaa" stroke-width="0.8" />
+<rect x="99.0" y="945.0" width="390.6" height="159.6" fill="url(#deck)" stroke="#a98d62" stroke-width="1.2" />
+<rect x="99.0" y="945.0" width="390.6" height="84.0" fill="none" stroke="#7a6542" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="294.3" y="1089.9" font-size="10" font-weight="bold" fill="#6b5535" text-anchor="middle">TERASA ~35 m² (dengta dalis ~2 m)</text>
+<rect x="157.8" y="974.4" width="100.8" height="42.0" rx="4" fill="#fff" stroke="#8a7556"/>
+<circle cx="174.6" cy="963.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="174.6" cy="1026.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="208.2" cy="963.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="208.2" cy="1026.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="241.8" cy="963.9" r="7" fill="#fff" stroke="#8a7556"/>
+<circle cx="241.8" cy="1026.9" r="7" fill="#fff" stroke="#8a7556"/>
+<rect x="330.0" y="1033.1999999999998" width="29.4" height="50.4" rx="5" fill="#fff" stroke="#8a7556"/>
+<rect x="380.40000000000003" y="1033.1999999999998" width="29.4" height="50.4" rx="5" fill="#fff" stroke="#8a7556"/>
+<rect x="430.8" y="1033.1999999999998" width="29.4" height="50.4" rx="5" fill="#fff" stroke="#8a7556"/>
+<rect x="120.0" y="420.0" width="634.2" height="504.0" fill="#fbf1df" stroke="none" stroke-width="0" />
+<rect x="120.0" y="420.0" width="156.5" height="160.6" fill="#e6effa" stroke="none" stroke-width="0" />
+<rect x="284.9" y="420.0" width="140.7" height="160.6" fill="#e6effa" stroke="none" stroke-width="0" />
+<rect x="433.9" y="420.0" width="86.1" height="143.8" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<rect x="528.5" y="420.0" width="132.3" height="143.8" fill="#ececec" stroke="none" stroke-width="0" />
+<rect x="669.1" y="420.0" width="85.0" height="143.8" fill="#ececec" stroke="none" stroke-width="0" />
+<rect x="120.0" y="589.0" width="110.2" height="195.3" fill="#e6effa" stroke="none" stroke-width="0" />
+<rect x="238.7" y="589.0" width="86.1" height="100.8" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<rect x="333.1" y="589.0" width="92.4" height="100.8" fill="#dff2f1" stroke="none" stroke-width="0" />
+<rect x="638.7" y="837.9" width="115.5" height="86.1" fill="#eee7f7" stroke="none" stroke-width="0" />
+<rect x="638.7" y="734.0" width="115.5" height="95.6" fill="#dff2f1" stroke="none" stroke-width="0" />
+<rect x="478.1" y="734.0" width="152.2" height="190.1" fill="#eee7f7" stroke="none" stroke-width="0" />
+<path d="M99.0,399.0 H775.1999999999999 V945.0 H99.0 Z M120,420 V924.0 H754.1999999999999 V420 Z" fill="#3a3a3a" fill-rule="evenodd"/>
+<path d="M99.0,399.0 H775.1999999999999 V945.0 H99.0 Z M111.6,411.6 V932.4 H762.5999999999999 V411.6 Z" fill="#8a8a8a" fill-rule="evenodd"/>
+<rect x="120.0" y="580.6" width="313.9" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="425.6" y="563.9" width="328.6" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="276.5" y="420.0" width="8.4" height="160.6" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="425.6" y="420.0" width="8.4" height="278.2" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="520.0" y="420.0" width="8.4" height="143.8" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="660.8" y="420.0" width="8.4" height="143.8" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="230.2" y="589.0" width="8.4" height="203.7" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="120.0" y="784.4" width="118.7" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="324.8" y="589.0" width="8.4" height="109.2" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="324.8" y="689.9" width="109.2" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="469.7" y="725.5" width="284.5" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="469.7" y="725.5" width="8.4" height="198.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="630.3" y="734.0" width="8.4" height="190.1" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="638.7" y="829.5" width="115.5" height="8.4" fill="#4a4a4a" stroke="none" stroke-width="0" />
+<rect x="145.2" y="399.0" width="92.4" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="145.2" y="399.0" width="92.4" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="145.2" y1="401.5" x2="237.6" y2="401.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="145.2" y1="404.9" x2="237.6" y2="404.9" stroke="#3c8dd6" stroke-width="2" />
+<line x1="145.2" y1="399.0" x2="145.2" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="237.6" y1="399.0" x2="237.6" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="145.2" y1="411.6" x2="237.6" y2="411.6" stroke="#aaa" stroke-width="0.8" />
+<line x1="145.2" y1="411.6" x2="145.2" y2="420.0" stroke="#999" stroke-width="0.8" />
+<line x1="237.6" y1="411.6" x2="237.6" y2="420.0" stroke="#999" stroke-width="0.8" />
+<rect x="325.8" y="399.0" width="84.0" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="325.8" y="399.0" width="84.0" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="325.8" y1="401.5" x2="409.8" y2="401.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="325.8" y1="404.9" x2="409.8" y2="404.9" stroke="#3c8dd6" stroke-width="2" />
+<line x1="325.8" y1="399.0" x2="325.8" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="409.8" y1="399.0" x2="409.8" y2="411.6" stroke="#333" stroke-width="1.4" />
+<line x1="325.8" y1="411.6" x2="409.8" y2="411.6" stroke="#aaa" stroke-width="0.8" />
+<line x1="325.8" y1="411.6" x2="325.8" y2="420.0" stroke="#999" stroke-width="0.8" />
+<line x1="409.8" y1="411.6" x2="409.8" y2="420.0" stroke="#999" stroke-width="0.8" />
+<rect x="99.0" y="638.4" width="21.0" height="84.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="99.0" y="638.4" width="12.6" height="84.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="101.5" y1="638.4" x2="101.5" y2="722.4" stroke="#3c8dd6" stroke-width="2" />
+<line x1="104.9" y1="638.4" x2="104.9" y2="722.4" stroke="#3c8dd6" stroke-width="2" />
+<line x1="99.0" y1="638.4" x2="111.6" y2="638.4" stroke="#333" stroke-width="1.4" />
+<line x1="99.0" y1="722.4" x2="111.6" y2="722.4" stroke="#333" stroke-width="1.4" />
+<line x1="111.6" y1="638.4" x2="111.6" y2="722.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="111.6" y1="638.4" x2="120.0" y2="638.4" stroke="#999" stroke-width="0.8" />
+<line x1="111.6" y1="722.4" x2="120.0" y2="722.4" stroke="#999" stroke-width="0.8" />
+<rect x="99.0" y="806.4" width="21.0" height="107.1" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="99.0" y="806.4" width="12.6" height="107.1" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="101.5" y1="806.4" x2="101.5" y2="913.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="104.9" y1="806.4" x2="104.9" y2="913.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="99.0" y1="806.4" x2="111.6" y2="806.4" stroke="#333" stroke-width="1.4" />
+<line x1="99.0" y1="913.5" x2="111.6" y2="913.5" stroke="#333" stroke-width="1.4" />
+<line x1="111.6" y1="806.4" x2="111.6" y2="913.5" stroke="#aaa" stroke-width="0.8" />
+<line x1="111.6" y1="806.4" x2="120.0" y2="806.4" stroke="#999" stroke-width="0.8" />
+<line x1="111.6" y1="913.5" x2="120.0" y2="913.5" stroke="#999" stroke-width="0.8" />
+<rect x="136.8" y="924.0" width="149.1" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="136.8" y="932.4" width="149.1" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="136.8" y1="942.5" x2="285.9" y2="942.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="136.8" y1="939.1" x2="285.9" y2="939.1" stroke="#3c8dd6" stroke-width="2" />
+<line x1="136.8" y1="945.0" x2="136.8" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="285.9" y1="945.0" x2="285.9" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="136.8" y1="932.4" x2="285.9" y2="932.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="136.8" y1="932.4" x2="136.8" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="285.9" y1="932.4" x2="285.9" y2="924.0" stroke="#999" stroke-width="0.8" />
+<rect x="296.4" y="924.0" width="155.4" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="296.4" y="932.4" width="155.4" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="296.4" y1="942.5" x2="378.3" y2="942.5" stroke="#3c8dd6" stroke-width="2.6" />
+<line x1="369.9" y1="939.1" x2="451.8" y2="939.1" stroke="#3c8dd6" stroke-width="2.6" />
+<line x1="296.4" y1="945.0" x2="296.4" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="451.8" y1="945.0" x2="451.8" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="296.4" y1="932.4" x2="451.8" y2="932.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="296.4" y1="932.4" x2="296.4" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="451.8" y1="932.4" x2="451.8" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="313.2" y1="955.5" x2="363.6" y2="955.5" stroke="#3c8dd6" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="374.1" y="959.7" font-size="7" font-weight="bold" fill="#2a6fa8" text-anchor="start">stumdomos durys į terasą</text>
+<rect x="754.2" y="747.6" width="21.0" height="46.2" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="762.6" y="747.6" width="12.6" height="46.2" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="772.7" y1="747.6" x2="772.7" y2="793.8" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="769.3" y1="747.6" x2="769.3" y2="793.8" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="775.2" y1="747.6" x2="762.6" y2="747.6" stroke="#333" stroke-width="1.4" />
+<line x1="775.2" y1="793.8" x2="762.6" y2="793.8" stroke="#333" stroke-width="1.4" />
+<line x1="762.6" y1="747.6" x2="762.6" y2="793.8" stroke="#aaa" stroke-width="0.8" />
+<line x1="762.6" y1="747.6" x2="754.2" y2="747.6" stroke="#999" stroke-width="0.8" />
+<line x1="762.6" y1="793.8" x2="754.2" y2="793.8" stroke="#999" stroke-width="0.8" />
+<rect x="498.0" y="924.0" width="109.2" height="21.0" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="498.0" y="932.4" width="109.2" height="12.6" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="498.0" y1="942.5" x2="607.2" y2="942.5" stroke="#3c8dd6" stroke-width="2" />
+<line x1="498.0" y1="939.1" x2="607.2" y2="939.1" stroke="#3c8dd6" stroke-width="2" />
+<line x1="498.0" y1="945.0" x2="498.0" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="607.2" y1="945.0" x2="607.2" y2="932.4" stroke="#333" stroke-width="1.4" />
+<line x1="498.0" y1="932.4" x2="607.2" y2="932.4" stroke="#aaa" stroke-width="0.8" />
+<line x1="498.0" y1="932.4" x2="498.0" y2="924.0" stroke="#999" stroke-width="0.8" />
+<line x1="607.2" y1="932.4" x2="607.2" y2="924.0" stroke="#999" stroke-width="0.8" />
+<rect x="754.2" y="619.5" width="21.0" height="89.2" fill="#f2f2f2" stroke="none" stroke-width="0" />
+<rect x="762.6" y="619.5" width="12.6" height="89.2" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="772.7" y1="619.5" x2="772.7" y2="708.8" stroke="#3c8dd6" stroke-width="2" />
+<line x1="769.3" y1="619.5" x2="769.3" y2="708.8" stroke="#3c8dd6" stroke-width="2" />
+<line x1="775.2" y1="619.5" x2="762.6" y2="619.5" stroke="#333" stroke-width="1.4" />
+<line x1="775.2" y1="708.8" x2="762.6" y2="708.8" stroke="#333" stroke-width="1.4" />
+<line x1="762.6" y1="619.5" x2="762.6" y2="708.8" stroke="#aaa" stroke-width="0.8" />
+<line x1="762.6" y1="619.5" x2="754.2" y2="619.5" stroke="#999" stroke-width="0.8" />
+<line x1="762.6" y1="708.8" x2="754.2" y2="708.8" stroke="#999" stroke-width="0.8" />
+<rect x="462.3" y="399.0" width="37.8" height="21.0" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<rect x="462.3" y="399.0" width="2.1" height="12.6" fill="#333" stroke="none" stroke-width="0" />
+<rect x="498.0" y="399.0" width="2.1" height="12.6" fill="#333" stroke="none" stroke-width="0" />
+<line x1="464.4" y1="406.1" x2="498.0" y2="406.1" stroke="#999" stroke-width="1" />
+<line x1="465.2" y1="401.1" x2="465.2" y2="368.3" stroke="#333" stroke-width="1.8" />
+<path d="M465.24,368.34000000000003 A32.8,32.8 0 0 1 498.0,401.1" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="439.2" y="399.0" width="23.1" height="21.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="439.2" y1="401.5" x2="462.3" y2="401.5" stroke="#3c8dd6" stroke-width="1.4" />
+<line x1="439.2" y1="404.9" x2="462.3" y2="404.9" stroke="#3c8dd6" stroke-width="1.4" />
+<rect x="439.2" y="399.0" width="1.3" height="21.0" fill="#333" stroke="none" stroke-width="0" />
+<line x1="439.2" y1="411.6" x2="462.3" y2="411.6" stroke="#bbb" stroke-width="0.8" />
+<rect x="519.6" y="495.6" width="9.2" height="37.8" fill="#ececec" stroke="none" stroke-width="0" />
+<rect x="519.0" y="495.6" width="10.5" height="1.7" fill="#333" stroke="none" stroke-width="0" />
+<rect x="519.0" y="531.7" width="10.5" height="1.7" fill="#333" stroke="none" stroke-width="0" />
+<line x1="529.9" y1="497.3" x2="564.4" y2="497.3" stroke="#333" stroke-width="1.8" />
+<path d="M564.36,497.28 A34.4,34.4 0 0 1 529.9200000000001,531.72" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="462.3" y="563.4" width="37.8" height="9.2" fill="#f6f4ef" stroke="none" stroke-width="0" />
+<line x1="462.3" y1="568.0" x2="462.3" y2="530.2" stroke="#333" stroke-width="1.6" />
+<path d="M462.3,530.2 A37.8,37.8 0 0 1 500.1,568.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="690.4" y="563.4" width="33.6" height="9.2" fill="#ececec" stroke="none" stroke-width="0" />
+<line x1="690.4" y1="568.0" x2="690.4" y2="534.4" stroke="#333" stroke-width="1.6" />
+<path d="M690.4,534.4 A33.6,33.6 0 0 1 724.0,568.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="241.0" y="580.2" width="32.8" height="9.2" fill="#e6effa" stroke="none" stroke-width="0" />
+<line x1="273.7" y1="584.9" x2="273.7" y2="552.1" stroke="#333" stroke-width="1.6" />
+<path d="M273.7,552.1 A32.8,32.8 0 0 0 241.0,584.9" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="288.0" y="580.2" width="33.6" height="9.2" fill="#e6effa" stroke="none" stroke-width="0" />
+<line x1="288.0" y1="584.9" x2="288.0" y2="551.2" stroke="#333" stroke-width="1.6" />
+<path d="M288.0,551.2 A33.6,33.6 0 0 1 321.6,584.9" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="229.8" y="622.6" width="9.2" height="33.6" fill="#e6effa" stroke="none" stroke-width="0" />
+<line x1="234.4" y1="656.2" x2="200.9" y2="656.2" stroke="#333" stroke-width="1.6" />
+<path d="M200.9,656.2 A33.6,33.6 0 0 1 234.4,622.6" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="324.3" y="596.4" width="9.2" height="33.6" fill="#dff2f1" stroke="none" stroke-width="0" />
+<line x1="328.9" y1="596.4" x2="362.5" y2="596.4" stroke="#333" stroke-width="1.6" />
+<path d="M362.5,596.4 A33.6,33.6 0 0 1 328.9,630.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="565.2" y="725.1" width="33.6" height="9.2" fill="#eee7f7" stroke="none" stroke-width="0" />
+<line x1="565.2" y1="729.8" x2="565.2" y2="763.4" stroke="#333" stroke-width="1.6" />
+<path d="M565.2,763.4 A33.6,33.6 0 0 0 598.8,729.8" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="629.9" y="764.4" width="9.2" height="33.6" fill="#dff2f1" stroke="none" stroke-width="0" />
+<line x1="634.5" y1="798.0" x2="600.9" y2="798.0" stroke="#333" stroke-width="1.6" />
+<path d="M600.9,798.0 A33.6,33.6 0 0 1 634.5,764.4" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="629.9" y="882.0" width="9.2" height="33.6" fill="#eee7f7" stroke="none" stroke-width="0" />
+<line x1="634.5" y1="915.6" x2="600.9" y2="915.6" stroke="#333" stroke-width="1.6" />
+<path d="M600.9,915.6 A33.6,33.6 0 0 1 634.5,882.0" fill="none" stroke="#777" stroke-width="0.9" stroke-dasharray="3 2"/>
+<rect x="149.4" y="422.1" width="58.8" height="25.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="178.8" y="438.5" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">stalas</text>
+<circle cx="178.8" cy="462.0" r="7" fill="#fff" stroke="#7a7a7a"/>
+<rect x="120.0" y="496.6" width="50.4" height="84.0" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="145.2" y="542.4" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">lova 120</text>
+<rect x="252.9" y="420.0" width="23.5" height="96.6" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="264.7" y="472.1" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">spinta</text>
+<rect x="183.0" y="563.6" width="50.4" height="14.7" rx="2" fill="#f3efe6" stroke="#7a7a7a" stroke-width="1"/>
+<text x="208.2" y="574.8" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">kn.</text>
+<rect x="284.9" y="420.0" width="25.2" height="96.6" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="297.4" y="472.1" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">spinta</text>
+<rect x="375.1" y="496.6" width="50.4" height="84.0" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="400.4" y="542.4" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">lova 120</text>
+<rect x="340.5" y="422.1" width="54.6" height="25.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="367.8" y="438.5" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">stalas</text>
+<circle cx="367.8" cy="462.0" r="7" fill="#fff" stroke="#7a7a7a"/>
+<rect x="407.7" y="424.2" width="14.7" height="54.6" rx="2" fill="#f3efe6" stroke="#7a7a7a" stroke-width="1"/>
+<text x="415.1" y="455.3" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">kn.</text>
+<rect x="120.0" y="589.0" width="75.6" height="25.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="157.8" y="605.4" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">spinta</text>
+<rect x="120.0" y="734.0" width="84.0" height="50.4" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="162.0" y="762.9" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">lova 120</text>
+<rect x="120.0" y="646.8" width="25.2" height="58.8" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="132.6" y="680.0" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">stalas</text>
+<circle cx="159.9" cy="676.2" r="7" fill="#fff" stroke="#7a7a7a"/>
+<rect x="216.4" y="672.0" width="13.9" height="54.6" rx="2" fill="#f3efe6" stroke="#7a7a7a" stroke-width="1"/>
+<text x="223.3" y="703.1" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">kn.</text>
+<rect x="384.6" y="592.2" width="37.8" height="39.9" rx="2" fill="#f4fbfb" stroke="#7a7a7a" stroke-width="1"/>
+<text x="403.5" y="615.9" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">dušas</text>
+<line x1="384.6" y1="632.1" x2="422.4" y2="632.1" stroke="#3c8dd6" stroke-width="2.6" />
+<line x1="384.6" y1="592.2" x2="384.6" y2="632.1" stroke="#3c8dd6" stroke-width="2.6" />
+<text x="403.5" y="620.8" font-size="5" font-weight="normal" fill="#2a6fa8" text-anchor="middle">uždaras</text>
+<rect x="336.3" y="667.8" width="18.9" height="20.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="345.8" y="681.7" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">sp.</text>
+<rect x="333.8" y="638.4" width="4.2" height="25.2" fill="#fbe3dc" stroke="#c0392b" stroke-width="1" />
+<line x1="333.8" y1="642.6" x2="338.0" y2="642.6" stroke="#c0392b" stroke-width="0.7" />
+<line x1="333.8" y1="646.8" x2="338.0" y2="646.8" stroke="#c0392b" stroke-width="0.7" />
+<line x1="333.8" y1="651.0" x2="338.0" y2="651.0" stroke="#c0392b" stroke-width="0.7" />
+<line x1="333.8" y1="655.2" x2="338.0" y2="655.2" stroke="#c0392b" stroke-width="0.7" />
+<line x1="333.8" y1="659.4" x2="338.0" y2="659.4" stroke="#c0392b" stroke-width="0.7" />
+<text x="347.6" y="653.1" font-size="5" font-weight="bold" fill="#c0392b" text-anchor="middle">gyv.</text>
+<rect x="361.5" y="669.9" width="27.3" height="18.1" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="375.1" y="682.7" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">krl.</text>
+<line x1="361.5" y1="688.0" x2="388.8" y2="688.0" stroke="#3c8dd6" stroke-width="3" />
+<rect x="393.0" y="682.5" width="29.4" height="6.3" rx="2" fill="#ddd" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="392.2" y="680.4" width="31.1" height="10.5" fill="none" stroke="#9a6a1e" stroke-dasharray="3 2"/>
+<rect x="399.3" y="663.6" width="16.8" height="18.9" rx="7" fill="#fff" stroke="#7a7a7a"/>
+<text x="407.7" y="675.4" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">WC</text>
+<rect x="437.1" y="457.8" width="23.1" height="88.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="448.6" y="505.7" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">spinta</text>
+<rect x="504.3" y="459.9" width="14.7" height="35.7" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="511.6" y="481.5" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">batai</text>
+<rect x="532.4" y="422.1" width="28.6" height="21.0" rx="2" fill="#e3f1e3" stroke="#7a7a7a" stroke-width="1"/>
+<text x="546.7" y="436.4" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">KAUP.</text>
+<rect x="566.0" y="422.1" width="24.4" height="10.5" rx="2" fill="#e3f1e3" stroke="#7a7a7a" stroke-width="1"/>
+<text x="578.2" y="431.1" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">INV</text>
+<rect x="566.0" y="433.4" width="24.4" height="6.7" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="578.2" y="446.9" font-size="4" font-weight="normal" fill="#7a5d00" text-anchor="middle">DC/AC apsaugos</text>
+<rect x="636.6" y="422.1" width="21.0" height="21.0" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="647.1" y="436.4" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">H</text>
+<circle cx="639.5" cy="452.8" r="5.880000000000001" fill="#e8f1f8" stroke="#5f7fa0"/>
+<circle cx="651.7" cy="452.8" r="5.880000000000001" fill="#e8f1f8" stroke="#5f7fa0"/>
+<circle cx="651.7" cy="465.4" r="5.880000000000001" fill="#e8f1f8" stroke="#5f7fa0"/>
+<text x="639.1" y="468.3" font-size="8" font-weight="bold" fill="#5f7fa0" text-anchor="middle">F</text>
+<rect x="638.7" y="473.8" width="18.9" height="16.0" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="648.1" y="485.5" font-size="5" font-weight="normal" fill="#666" text-anchor="middle">druska</text>
+<rect x="651.7" y="492.2" width="5.9" height="39.1" fill="#f0a050" stroke="#a0522d" stroke-width="1.2" />
+<text x="642.9" y="504.0" font-size="6" font-weight="bold" fill="#a0522d" text-anchor="middle">GŠ</text>
+<text x="642.9" y="511.6" font-size="6" font-weight="bold" fill="#a0522d" text-anchor="middle">kol.</text>
+<rect x="531.6" y="537.6" width="25.2" height="23.1" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="544.2" y="548.1" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">SM</text>
+<text x="544.2" y="556.5" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">+DŽ</text>
+<rect x="558.9" y="537.6" width="21.0" height="23.1" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="569.4" y="552.9" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">stalv.</text>
+<rect x="579.9" y="537.6" width="19.7" height="23.1" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="582.8399999999999" y="540.96" width="13.860000000000001" height="15.12" rx="4" fill="#dfeef8" stroke="#7a7a7a"/>
+<text x="589.6" y="550.2" font-size="6" font-weight="normal" fill="#555" text-anchor="middle">krl.</text>
+<circle cx="615.6" cy="546.8" r="13.860000000000001" fill="#fff" stroke="#7a7a7a"/>
+<text x="615.6" y="545.6" font-size="7" font-weight="bold" fill="#666" text-anchor="middle">VŠ</text>
+<text x="615.6" y="554.0" font-size="5" font-weight="normal" fill="#666" text-anchor="middle">300 l</text>
+<rect x="631.6" y="534.2" width="26.0" height="26.5" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="644.6" y="545.2" font-size="5" font-weight="bold" fill="#555" text-anchor="middle">geoterm.</text>
+<text x="644.6" y="553.6" font-size="5" font-weight="normal" fill="#555" text-anchor="middle">ŠS 60×65</text>
+<rect x="631.56" y="506.1" width="26.04" height="27.3" fill="none" stroke="#9b7fc7" stroke-dasharray="3 2"/>
+<text x="644.6" y="521.6" font-size="4" font-weight="normal" fill="#7a5fa7" text-anchor="middle">aptarn.</text>
+<rect x="565.2" y="462.0" width="46.2" height="25.2" fill="none" stroke="#777" stroke-dasharray="4 3"/>
+<text x="588.3" y="473.3" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">REK</text>
+<text x="588.3" y="482.2" font-size="5" font-weight="normal" fill="#666" text-anchor="middle">po lubomis</text>
+<rect x="605.1" y="512.4" width="10.5" height="10.5" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.2" />
+<line x1="605.1" y1="512.4" x2="615.6" y2="522.9" stroke="#546e7a" stroke-width="1" />
+<line x1="615.6" y1="512.4" x2="605.1" y2="522.9" stroke="#546e7a" stroke-width="1" />
+<text x="610.6" y="530.0" font-size="5" font-weight="normal" fill="#546e7a" text-anchor="middle">trapas</text>
+<rect x="521.5" y="443.1" width="7.6" height="44.1" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="542.1" y="462.0" font-size="6" font-weight="normal" fill="#7a5d00" text-anchor="middle">skyd.</text>
+<text x="542.1" y="471.2" font-size="5" font-weight="normal" fill="#7a5d00" text-anchor="middle">įleista</text>
+<text x="542.1" y="479.6" font-size="6" font-weight="normal" fill="#7a5d00" text-anchor="middle">+IT</text>
+<rect x="672.3" y="422.1" width="79.8" height="16.8" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="672.3" y="438.9" width="16.8" height="107.1" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="735.3" y="438.9" width="16.8" height="102.9" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="712.2" y="462.0" font-size="7" font-weight="normal" fill="#777" text-anchor="middle">lentynos</text>
+<text x="712.2" y="529.2" font-size="7" font-weight="normal" fill="#777" text-anchor="middle">šluotos</text>
+<rect x="722.7" y="574.6" width="31.5" height="39.5" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<line x1="724.0" y1="594.3" x2="752.9" y2="594.3" stroke="#7a7a7a" stroke-width="0.8" />
+<text x="738.2" y="590.1" font-size="5" font-weight="normal" fill="#555" text-anchor="middle">šaldyt.</text>
+<text x="738.2" y="604.8" font-size="5" font-weight="normal" fill="#555" text-anchor="middle">2-durų</text>
+<rect x="726.9" y="614.0" width="27.3" height="108.4" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="728.2" y="623.7" width="24.8" height="25.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="740.6" y="640.1" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">IM</text>
+<rect x="731.94" y="651.0" width="19.32" height="29.4" rx="4" fill="#dfeef8" stroke="#555" stroke-width="1.3"/>
+<rect x="734.46" y="653.52" width="14.280000000000001" height="24.36" rx="3" fill="#c9e2f2" stroke="#7a7a7a"/>
+<circle cx="750.8" cy="665.7" r="3" fill="#888" stroke="#555"/>
+<text x="741.6" y="685.9" font-size="5" font-weight="normal" fill="#2a6fa8" text-anchor="middle">kriauklė</text>
+<rect x="605.1" y="697.2" width="25.2" height="26.0" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="617.7" y="709.0" font-size="5" font-weight="normal" fill="#555" text-anchor="middle">orkaitė</text>
+<text x="617.7" y="717.4" font-size="5" font-weight="normal" fill="#555" text-anchor="middle">+ mikrob.</text>
+<rect x="630.3" y="697.2" width="96.6" height="25.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="657.6" y="711.9" font-size="5" font-weight="normal" fill="#666" text-anchor="middle">stalviršis</text>
+<circle cx="689.1" cy="703.5" r="4" fill="none" stroke="#7a7a7a"/>
+<circle cx="703.8" cy="703.5" r="4" fill="none" stroke="#7a7a7a"/>
+<circle cx="689.1" cy="716.1" r="4" fill="none" stroke="#7a7a7a"/>
+<circle cx="703.8" cy="716.1" r="4" fill="none" stroke="#7a7a7a"/>
+<text x="695.4" y="693.0" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">viryklė</text>
+<path d="M720.6,594.3 L724.8000000000001,665.7 L696.24,695.0999999999999 Z" fill="#2e8b57" fill-opacity="0.07" stroke="#2e8b57" stroke-width="1.3" stroke-dasharray="5 3"/>
+<rect x="628.2" y="573.3" width="33.6" height="71.4" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="645.0" y="612.8" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">pusiasalis</text>
+<rect x="605.1" y="710.8499999999999" width="149.1" height="14.7" fill="none" stroke="#9a6a1e" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="642.9" y="693.0" font-size="4" font-weight="normal" fill="#9a6a1e" text-anchor="middle">pakab. spintelės iki sienos</text>
+<rect x="485.4" y="630.0" width="75.6" height="37.8" rx="4" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="523.2" y="652.7" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">180×90</text>
+<circle cx="502.2" cy="618.2" r="7" fill="#fff" stroke="#7a7a7a"/>
+<circle cx="502.2" cy="679.6" r="7" fill="#fff" stroke="#7a7a7a"/>
+<circle cx="523.2" cy="618.2" r="7" fill="#fff" stroke="#7a7a7a"/>
+<circle cx="523.2" cy="679.6" r="7" fill="#fff" stroke="#7a7a7a"/>
+<circle cx="544.2" cy="618.2" r="7" fill="#fff" stroke="#7a7a7a"/>
+<circle cx="544.2" cy="679.6" r="7" fill="#fff" stroke="#7a7a7a"/>
+<line x1="554.7" y1="573.3" x2="554.7" y2="630.0" stroke="#d35400" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="566.0" y="602.7" font-size="7" font-weight="bold" fill="#d35400" text-anchor="middle">1,35</text>
+<line x1="554.7" y1="667.8" x2="554.7" y2="724.5" stroke="#d35400" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="566.0" y="703.5" font-size="7" font-weight="bold" fill="#d35400" text-anchor="middle">1,35</text>
+<line x1="435.0" y1="648.9" x2="485.4" y2="648.9" stroke="#d35400" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="460.2" y="644.7" font-size="7" font-weight="bold" fill="#d35400" text-anchor="middle">1,20</text>
+<line x1="561.0" y1="638.4" x2="628.2" y2="638.4" stroke="#d35400" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="594.6" y="634.2" font-size="7" font-weight="bold" fill="#d35400" text-anchor="middle">1,60</text>
+<path d="M288.0,772.8 H325.8 V840.0 H397.2 V877.8 H288.0 Z" fill="#f2e7da" stroke="#7a7a7a" stroke-width="1.2"/>
+<text x="306.9" y="806.4" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">minkštas</text>
+<text x="306.9" y="819.0" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">kampas</text>
+<rect x="342.6" y="781.2" width="42.0" height="33.6" rx="5" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="363.6" y="801.8" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">kavos st.</text>
+<rect x="449.7" y="751.8" width="16.8" height="92.4" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<line x1="447.6" y1="764.4" x2="447.6" y2="831.6" stroke="#222" stroke-width="4" />
+<text x="435.0" y="802.2" font-size="9" font-weight="bold" fill="#333" text-anchor="middle">TV</text>
+<path d="M120,831.6 H145.2 V898.8 H241.8 V924.0 H120 Z" fill="#f2e7da" stroke="#7a7a7a" stroke-width="1.1"/>
+<text x="187.2" y="915.6" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">sėdima palangė</text>
+<circle cx="174.6" cy="865.2" r="12.6" fill="#fff" stroke="#7a7a7a"/>
+<rect x="147.3" y="794.6" width="73.5" height="13.9" rx="2" fill="#f3efe6" stroke="#7a7a7a" stroke-width="1"/>
+<text x="184.1" y="805.4" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">žaislai / knygos</text>
+<circle cx="218.7" cy="877.8" r="10.5" fill="#cfe5c0" stroke="#7aa865"/>
+<rect x="479.1" y="798.0" width="84.0" height="75.6" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="521.1" y="839.6" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">lova 180×200</text>
+<rect x="479.1" y="798.0" width="14.7" height="75.6" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="479.1" y="777.0" width="18.9" height="18.9" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="479.1" y="875.7" width="18.9" height="18.9" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="611.4" y="812.7" width="17.6" height="46.2" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="620.2" y="833.7" font-size="5" font-weight="normal" fill="#666" text-anchor="middle">kosm.</text>
+<text x="620.2" y="841.3" font-size="5" font-weight="normal" fill="#666" text-anchor="middle">st.</text>
+<circle cx="596.7" cy="835.8" r="7" fill="#fff" stroke="#7a7a7a"/>
+<text x="722.7" y="810.6" font-size="5" font-weight="bold" fill="#2a6fa8" text-anchor="middle">langas matinis iki 1,6 m →</text>
+<rect x="712.2" y="735.0" width="41.2" height="63.0" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="733.2" y="762.3" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">walk-in</text>
+<text x="733.2" y="770.7" font-size="5" font-weight="normal" fill="#666" text-anchor="middle">dušas 100×150</text>
+<line x1="712.2" y1="735.0" x2="712.2" y2="777.0" stroke="#3c8dd6" stroke-width="2.4" />
+<rect x="642.9" y="735.0" width="29.4" height="6.3" rx="2" fill="#ddd" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="642.1" y="732.9" width="31.1" height="10.5" fill="none" stroke="#9a6a1e" stroke-dasharray="3 2"/>
+<rect x="649.2" y="741.3" width="16.8" height="19.7" rx="7" fill="#fff" stroke="#7a7a7a"/>
+<text x="657.6" y="753.1" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">WC</text>
+<rect x="640.0" y="810.6" width="18.9" height="18.1" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="649.4" y="823.4" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">sp.</text>
+<rect x="672.3" y="809.3" width="29.4" height="19.3" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="687.0" y="822.8" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">krl.</text>
+<line x1="672.3" y1="828.7" x2="701.7" y2="828.7" stroke="#3c8dd6" stroke-width="3" />
+<rect x="718.5" y="824.5" width="25.2" height="4.2" fill="#fbe3dc" stroke="#c0392b" stroke-width="1" />
+<line x1="722.7" y1="824.5" x2="722.7" y2="828.7" stroke="#c0392b" stroke-width="0.7" />
+<line x1="726.9" y1="824.5" x2="726.9" y2="828.7" stroke="#c0392b" stroke-width="0.7" />
+<line x1="731.1" y1="824.5" x2="731.1" y2="828.7" stroke="#c0392b" stroke-width="0.7" />
+<line x1="735.3" y1="824.5" x2="735.3" y2="828.7" stroke="#c0392b" stroke-width="0.7" />
+<line x1="739.5" y1="824.5" x2="739.5" y2="828.7" stroke="#c0392b" stroke-width="0.7" />
+<text x="731.1" y="819.8" font-size="5" font-weight="bold" fill="#c0392b" text-anchor="middle">gyv.</text>
+<rect x="640.8" y="840.0" width="111.3" height="25.2" rx="2" fill="#f3efe6" stroke="#7a7a7a" stroke-width="1"/>
+<text x="696.5" y="856.4" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">kabykla</text>
+<rect x="737.4" y="865.2" width="14.7" height="56.7" rx="2" fill="#fff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="731.1" y="894.6" font-size="6" font-weight="normal" fill="#777" text-anchor="middle">l.</text>
+<rect x="661.8" y="907.2" width="73.5" height="14.7" rx="2" fill="#f3efe6" stroke="#7a7a7a" stroke-width="1"/>
+<text x="698.6" y="918.3" font-size="6" font-weight="normal" fill="#666" text-anchor="middle">batai</text>
+<line x1="239.7" y1="729.8" x2="468.6" y2="729.8" stroke="#c0392b" stroke-width="3" stroke-dasharray="10 5"/>
+<text x="363.6" y="722.4" font-size="8" font-weight="bold" fill="#c0392b" text-anchor="middle">sija ~5,5 m</text>
+<text x="212.4" y="512.4" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Vaiko 1</text>
+<text x="212.4" y="528.4" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">14,2 m²</text>
+<text x="342.6" y="512.4" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Vaiko 2</text>
+<text x="342.6" y="528.4" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">12,8 m²</text>
+<text x="180.9" y="703.5" font-size="8" font-weight="bold" fill="#222" text-anchor="middle">Vaiko 3</text>
+<text x="180.9" y="719.5" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">12,2 m²</text>
+<text x="281.7" y="655.2" font-size="7" font-weight="normal" fill="#666" text-anchor="middle">holas (atviras)</text>
+<text x="361.5" y="642.6" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Vonia 2</text>
+<text x="361.5" y="658.6" font-size="6" font-weight="normal" fill="#555" text-anchor="middle">5,3 m²</text>
+<text x="584.1" y="506.1" font-size="8" font-weight="bold" fill="#222" text-anchor="middle">Katilinė</text>
+<text x="584.1" y="522.1" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">10,8 m²</text>
+<text x="482.0" y="480.9" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Prieškamb.</text>
+<text x="482.0" y="496.9" font-size="6" font-weight="normal" fill="#555" text-anchor="middle">7,0 m²</text>
+<text x="712.2" y="489.3" font-size="8" font-weight="bold" fill="#222" text-anchor="middle">Sandėl.</text>
+<text x="712.2" y="505.3" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">6,9 m²</text>
+<text x="684.9" y="625.8" font-size="8" font-weight="bold" fill="#222" text-anchor="middle">Virtuvė</text>
+<text x="684.9" y="641.8" font-size="7" font-weight="normal" fill="#555" text-anchor="middle">15,0 m²</text>
+<text x="506.4" y="711.9" font-size="8" font-weight="bold" fill="#222" text-anchor="middle">Valgomasis ~13 m²</text>
+<text x="414.0" y="896.7" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Svetainė</text>
+<text x="414.0" y="912.7" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">32,0 m²</text>
+<text x="556.8" y="900.9" font-size="9" font-weight="bold" fill="#222" text-anchor="middle">Tėvų miegamasis</text>
+<text x="556.8" y="916.9" font-size="8" font-weight="normal" fill="#555" text-anchor="middle">16,4 m²</text>
+<text x="695.4" y="884.1" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Drabužinė</text>
+<text x="695.4" y="900.1" font-size="6" font-weight="normal" fill="#555" text-anchor="middle">5,6 m²</text>
+<text x="680.7" y="783.3" font-size="7" font-weight="bold" fill="#222" text-anchor="middle">Vonia</text>
+<text x="680.7" y="799.3" font-size="6" font-weight="normal" fill="#555" text-anchor="middle">6,3 m²</text>
+<path d="M246.0,197.39999999999998 L231.3,247.79999999999998 L246.0,235.2 L260.70000000000005,247.79999999999998 Z" fill="#333"/>
+<text x="246.0" y="191.1" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">Š</text>
+<rect x="52.8" y="117.6" width="42.0" height="6.3" fill="#333" stroke="#333" stroke-width="0.8" />
+<rect x="94.8" y="117.6" width="42.0" height="6.3" fill="#fff" stroke="#333" stroke-width="0.8" />
+<rect x="136.8" y="117.6" width="42.0" height="6.3" fill="#333" stroke="#333" stroke-width="0.8" />
+<rect x="178.8" y="117.6" width="42.0" height="6.3" fill="#fff" stroke="#333" stroke-width="0.8" />
+<rect x="220.8" y="117.6" width="42.0" height="6.3" fill="#333" stroke="#333" stroke-width="0.8" />
+<text x="52.8" y="113.4" font-size="8" font-weight="normal" fill="#333" text-anchor="middle">0</text>
+<text x="262.8" y="113.4" font-size="8" font-weight="normal" fill="#333" text-anchor="middle">5 m</text>
+<text x="40" y="44" font-size="23" font-weight="bold" fill="#222">Kompaktiškas vieno aukšto namas — planas, 38 variantas</text>
+<text x="40" y="70" font-size="13" fill="#555">Vidaus matmenys 15,1 × 12,0 m · išorės 16,1 × 13,0 m · naudingas plotas ~169 m² · vidinės sienos 200 mm silikatas, lauko 200 mm silikatas + 300 mm šiltinimas</text>
+<rect x="1090.2" y="96" width="434.79999999999995" height="1064" rx="8" fill="#fafafa" stroke="#ddd"/>
+<text x="1106.2" y="136" font-size="12" font-weight="bold" fill="#9a6a1e">DIENOS ZONA</text>
+<text x="1106.2" y="154" font-size="11.5" font-weight="normal" fill="#333">Virtuvė</text>
+<text x="1509" y="154" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~15 m²</text>
+<text x="1106.2" y="173" font-size="11.5" font-weight="normal" fill="#333">Valgomasis + praėjimai</text>
+<text x="1509" y="173" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~16 m²</text>
+<text x="1106.2" y="192" font-size="11.5" font-weight="normal" fill="#333">Svetainė</text>
+<text x="1509" y="192" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~32 m²</text>
+<text x="1106.2" y="211" font-size="11.5" font-weight="bold" fill="#333">  Bendra erdvė iš viso</text>
+<text x="1509" y="211" font-size="11.5" font-weight="bold" fill="#333" text-anchor="end">~66 m²</text>
+<text x="1106.2" y="230" font-size="11.5" font-weight="normal" fill="#333">Prieškambaris</text>
+<text x="1509" y="230" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">7,0 m²</text>
+<text x="1106.2" y="249" font-size="11.5" font-weight="normal" fill="#333">Sandėliukas</text>
+<text x="1509" y="249" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">6,9 m²</text>
+<text x="1106.2" y="268" font-size="11.5" font-weight="normal" fill="#333">Katilinė / skalbykla</text>
+<text x="1509" y="268" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">10,8 m²</text>
+<text x="1106.2" y="295" font-size="12" font-weight="bold" fill="#9a6a1e">TĖVŲ ZONA</text>
+<text x="1106.2" y="313" font-size="11.5" font-weight="normal" fill="#333">Miegamasis</text>
+<text x="1509" y="313" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">16,4 m²</text>
+<text x="1106.2" y="332" font-size="11.5" font-weight="normal" fill="#333">Drabužinė</text>
+<text x="1509" y="332" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">5,6 m²</text>
+<text x="1106.2" y="351" font-size="11.5" font-weight="normal" fill="#333">Vonia</text>
+<text x="1509" y="351" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">6,3 m²</text>
+<text x="1106.2" y="378" font-size="12" font-weight="bold" fill="#9a6a1e">VAIKŲ ZONA</text>
+<text x="1106.2" y="396" font-size="11.5" font-weight="normal" fill="#333">Vaikų kambariai</text>
+<text x="1509" y="396" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">14,2 / 12,8 / 12,2 m²</text>
+<text x="1106.2" y="415" font-size="11.5" font-weight="normal" fill="#333">Vonia 2</text>
+<text x="1509" y="415" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">5,3 m²</text>
+<text x="1106.2" y="434" font-size="11.5" font-weight="normal" fill="#333">Holas</text>
+<text x="1509" y="434" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">4,9 m²</text>
+<text x="1106.2" y="453" font-size="11.5" font-weight="bold" fill="#333">IŠ VISO (naudingas)</text>
+<text x="1509" y="453" font-size="11.5" font-weight="bold" fill="#333" text-anchor="end">~169 m²</text>
+<text x="1106.2" y="472" font-size="11.5" font-weight="normal" fill="#333">Užstatymo plotas</text>
+<text x="1509" y="472" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~209 m²</text>
+<text x="1106.2" y="499" font-size="12" font-weight="bold" fill="#9a6a1e">LAUKE</text>
+<text x="1106.2" y="517" font-size="11.5" font-weight="normal" fill="#333">Terasa</text>
+<text x="1509" y="517" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~35 m²</text>
+<text x="1106.2" y="536" font-size="11.5" font-weight="normal" fill="#333">Stoginė EV</text>
+<text x="1509" y="536" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~31 m²</text>
+<text x="1106.2" y="555" font-size="11.5" font-weight="normal" fill="#333">Prieangis</text>
+<text x="1509" y="555" font-size="11.5" font-weight="normal" fill="#333" text-anchor="end">~3,6 m²</text>
+<text x="1106.2" y="590" font-size="12" font-weight="bold" fill="#9a6a1e">ŽYMĖJIMAI</text>
+<line x1="1106.2" y1="604" x2="1124.2" y2="604" stroke="#3c8dd6" stroke-width="2"/><line x1="1106.2" y1="608" x2="1124.2" y2="608" stroke="#3c8dd6" stroke-width="2"/>
+<text x="1132.2" y="610" font-size="10.5" fill="#555">Langai / stiklinės durys</text>
+<rect x="1106.2" y="619" width="18" height="9" fill="#3a3a3a"/>
+<text x="1132.2" y="628" font-size="10.5" fill="#555">Lauko sienos: silikatas 200 + šiltinimas 300 mm</text>
+<rect x="1106.2" y="638" width="18" height="5" fill="#4a4a4a"/>
+<text x="1132.2" y="646" font-size="10.5" fill="#555">Vidinės sienos 200 mm (silikatas)</text>
+<line x1="1106.2" y1="660" x2="1124.2" y2="660" stroke="#c0392b" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="1132.2" y="664" font-size="10.5" fill="#555">Klijuoto medžio sija (be kolonų)</text>
+<line x1="1106.2" y1="678" x2="1124.2" y2="678" stroke="#d35400" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="1132.2" y="682" font-size="10.5" fill="#555">Atstumai nuo valgomojo stalo, m</text>
+<rect x="1106.2" y="691" width="18" height="8" fill="none" stroke="#9a6a1e" stroke-dasharray="3 2"/>
+<text x="1132.2" y="700" font-size="10.5" fill="#555">Lentynėlės virš pakabinamo WC rėmo</text>
+<path d="M1106.2,717 L1115.2,708 L1124.2,717 Z" fill="none" stroke="#2e8b57" stroke-dasharray="3 2"/>
+<text x="1132.2" y="718" font-size="10.5" fill="#555">Darbo trikampis ~5,4 m, IM – indaplovė</text>
+<rect x="1106.2" y="728" width="18" height="6" fill="#f0a050" stroke="#a0522d"/>
+<text x="1132.2" y="736" font-size="10.5" fill="#555">GŠ kol. – grindų šildymo kolektorius</text>
+<rect x="1106.2" y="745" width="18" height="7" fill="#fbe3dc" stroke="#c0392b"/>
+<text x="1132.2" y="754" font-size="10.5" fill="#555">gyv. – šildomas rankšluostinis (~60 cm)</text>
+<text x="1106.2" y="772" font-size="10.5" fill="#555">Didžiausias tarpatramis ~5,0 m (≤ 6 m)</text>
+<text x="1106.2" y="790" font-size="10.5" fill="#555">SM+DŽ – skalb. mašina ir džiovyklė (stulpelis),</text>
+<text x="1106.2" y="806" font-size="10.5" fill="#555">VŠ – vandens šildytuvas 300 l,</text>
+<text x="1106.2" y="822" font-size="10.5" fill="#555">ŠS – geoterminis šilumos siurblys,</text>
+<text x="1106.2" y="838" font-size="10.5" fill="#555">REK – rekuperatorius, INV – saulės inverteris,</text>
+<text x="1106.2" y="854" font-size="10.5" fill="#555">KAUP. – energijos kaupiklis (10–15 kWh),</text>
+<text x="1106.2" y="870" font-size="10.5" fill="#555">F – vandens filtras (3 balionai) + druska,</text>
+<text x="1106.2" y="886" font-size="10.5" fill="#555">H – hidroforas, kn. – knygų lentyna</text>
+<text x="1106.2" y="910" font-size="10" fill="#888" font-style="italic">Koncepcinis eskizas, ne techninis projektas.</text>
+</svg>
